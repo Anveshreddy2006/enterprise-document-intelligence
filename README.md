@@ -169,9 +169,9 @@ The application retrieves the relevant context from the document before generati
 
 **Shashank Sai**
 
-GitHub: https://github.com/shashanksai17
+GitHub: https://github.com/Anveshreddy2006
 
-LinkedIn: https://www.linkedin.com/in/shashanksai-kotagiri-9254aa327/
+LinkedIn: https://www.linkedin.com/in/padidamanveshreddy/
 
 ---
 
