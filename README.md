@@ -1,5 +1,5 @@
 # RAG
-# 📄 Production-Grade RAG PDF Question Answering System
+# 📄 Document Data Pipeline & Query System
 
 A Retrieval-Augmented Generation (RAG) application that enables users to upload PDF documents and ask natural language questions based on the document content. The system retrieves the most relevant information using semantic search and generates accurate responses using OpenAI Large Language Models.
 
